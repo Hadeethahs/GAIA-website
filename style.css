@@ -1,0 +1,436 @@
+/*This is a main style sheet
+
+/color scheme
+/*CSS HEX
+--buff: #cea07e; background 1
+--coyote: #846c5b;
+--persian-red: #bb4430 font
+--chamoise: #8f7e4fff; background 2
+--eggplant: ##443742;button/call to action*/
+
+
+
+.bg-home {
+  background-color:#407986;
+  padding: 10px;  
+}
+
+body {
+    font-family: Roboto;
+    background-color: #0B2027;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color:#0B2027; 
+    display: flex;
+    justify-content: space-around;
+}
+
+ul li a {
+    display: block;
+    color:white;
+    padding: 14px 16px;
+    text-decoration: none;    
+}
+
+ul li a:hover {
+    background-color:grey;
+}
+body, html {
+    height:100%;
+    margin: 0;
+}
+.bg-image {
+    /* The image used */
+    background-image: url("picture/forest.jpg");
+
+    /* Full height */
+    height: 50%; 
+
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/*Cointainer for text over image*/
+.text {
+    position: relative;
+    text-align: center;
+    color: cornsilk;
+}
+
+/*Top left text*/
+.top-left {
+    position: absolute;
+    top: 22px;
+    left: 25px;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 400px;
+}
+
+/*tells the browser to account for any border and padding in */
+/*the values you specify for an element's width and height*/
+* {
+  box-sizing: border-box;
+}
+
+/* Create four equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 25%;
+  padding: 20px;
+}
+
+/* Clear floats after the columns If an element is taller than the */
+/*element containing it, and it is floated, it will overflow outside of its container.*/
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* On screens that are 992px wide or less, go from four columns to two columns */
+@media screen and (max-width: 992px) {
+  .column {
+    width: 50%;
+  }
+}
+
+/* On screens that are 600px wide or less, go from four columns to two columns */
+@media screen and (max-width: 600px) {
+  .column {
+    width: 100%;
+  }
+}
+
+.all .testimonial {
+  margin:0;
+  padding:5px;
+  background-color: white;
+}
+
+.testimonial {
+  border: 2px;
+  background-color:#0B2027;
+  border-radius: 5px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.testimonial::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.testimonial img {
+  float: left;
+  margin-right: 16px;
+  border-radius: 50%;  
+}
+
+.testimonial span{
+  font-size: 20px;
+  margin-right: 15px;
+}
+
+@media (max-width: 600px) {
+  .testimonial  {
+    text-align: center;
+  }
+  .testimonial img {
+    float: none;
+    margin: auto;
+    display: block;
+  } 
+}
+
+*{
+  box-sizing: border-box;
+}
+
+.box{
+  padding: 30px;
+  text-align: center;
+  background-color: cornsilk;
+}
+
+.button{
+  background-color: #0B2027;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+
+
+/* About Section */
+.about-section{
+  padding: 30px;
+  text-align: center;
+  background-color:#407986;
+}
+
+*, *::before, ::after {
+  box-sizing: border-box;
+}
+
+.icolumn {
+  float: left;
+  width: 33.33%;
+  margin-bottom: 16px;
+  padding: 0 8px;
+
+}
+
+.icard {
+  box-shadow: 0 4px 8px 0 #0B2027;
+  margin: 8px;
+  border: 1px solid #444;
+}
+
+.icontainer {
+  padding: 0 16px;
+}
+
+.icontainer::after, .irow::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+@media screen and (max-width: 650px) {
+  .icolumn {
+    width: 100%;
+    display: block;
+  }
+}
+
+
+/*Recycling Section*/
+* {
+  box-sizing:border-box;
+}
+
+body {
+  margin: 0;
+  font-family:Roboto;
+}
+
+.container {
+  padding: 64px;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both
+}
+
+.column-66 {
+  float: left;
+  width: 66.66666%;
+  padding: 20px;
+}
+
+.column-33 {
+  float: left;
+  width: 33.33333%;
+  padding: 20px;
+}
+
+.large-font {
+  font-size: 48px;
+}
+
+.xlarge-font {
+  font-size: 64px
+}
+
+
+img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+@media screen and (max-width: 1000px) {
+  .column-66,
+  .column-33 {
+    width: 100%;
+    text-align: center;
+  }
+  img {
+    margin: auto;
+  }
+}
+
+.icon-text{
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.icon-text img{
+  width:40px;
+  height:40px;
+} 
+
+
+
+/* Create two equal columns that floats next to each other */
+.mycolumn {
+  float: left;
+  width: 50%;
+  padding: 10px; 
+  
+}
+
+/* Clear floats after the columns */
+.my-row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+  .mycolumn {
+    width: 100%;
+  }
+}
+
+
+
+/*Forest Section/*index section*,About Section*/
+
+
+/* Float four columns side by side */
+.fcolumn {
+  float: left;
+  width: 25%;
+  padding: 0 10px;
+}
+
+/* Remove extra left and right margins, due to padding */
+.frow {margin: 0 -10px;}
+
+/* Clear floats after the columns */
+.frow:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive columns */
+@media screen and (max-width: 600px) {
+  .fcolumn {
+    width: 100%;
+    display: block;
+    margin-bottom: 20px;
+  }
+}
+
+/* Style the counter cards */
+.fcard {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  padding: 16px;
+  text-align: center;;
+  background-color: cornsilk;
+}
+
+
+/* Mountain Section */
+.header {
+  padding: 20px;
+  text-align: center;
+  background:#407986;
+  color: white;
+  font-size: 20px;
+}
+
+
+
+
+/* Weather Section */
+.weather-section{
+  background-color:#407986;
+  padding:30px
+}
+.col-container {
+  display: table;
+  width: 100%;
+}
+.col {
+  display: table-cell;
+  padding: 15px;
+}
+
+@media only screen and (max-width: 600px) {
+  .col { 
+    display: block;
+    width: 100%;
+  }
+}
+
+
+/*Contact Section*/
+.contact-section{
+  background-color:#407986;
+  padding:30px
+}
+
+.myicon-text{
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.myicon-text img{
+  width:40px;
+  height:40px;
+}
+
+.center{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+ 
+/*style for tablet*/
+
+@media screen and (max-width: 992px){
+    .bg-home{
+	 background-color:#407986;		
+}
+}
+
+/*style for phone*/
+
+@media screen and (max-width: 600px){
+   .bg-home{
+	 background: color #407986;
+   }
+  }
+
+
+/* Footer */
+.footer {
+    background-color: #0B2027;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
